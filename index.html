@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Emmanuel Ifeka's portfolio of mechatronics, data analysis and Python projects.">
+  <title>Emmanuel Ifeka | Engineering & Data Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Emmanuel Ifeka home"><span class="brand-mark">EI</span> Emmanuel Ifeka</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Engineering & data portfolio</p>
+        <h1>Emmanuel<br>Ifeka<span class="period">.</span></h1>
+        <p class="lead">Mechatronics Engineer with a focus on data analysis, Python and embedded systems.</p>
+        <p class="intro">I build projects that connect physical systems with software and data. Explore the prototypes, analysis and code behind my work.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/ManueloIG">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/robot.png" alt="Autonomous mobile robot approaching an object">
+        <div class="image-caption"><span>Featured prototype</span><span>01 / Robotics</span></div>
+      </div>
+    </section>
+    <section class="section projects" id="projects">
+      <div class="wrap">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects</h2>
+        <p class="section-intro">A selection of engineering and data projects, with source files and documentation on GitHub.</p>
+        <div class="project-grid">
+          <article class="card">
+            <div class="card-art robot-art"><img src="assets/robot.png" alt="Colour sorting mobile robot prototype"></div>
+            <div class="card-body">
+              <p class="category">01 · Embedded robotics</p>
+              <h3>Autonomous Mobile Robot</h3>
+              <p>An Arduino prototype for detecting, picking up and sorting objects by colour using a mobile chassis and servo gripper.</p>
+              <div class="tags"><span>Arduino</span><span>Robotics</span><span>Sensors</span></div>
+              <a class="project-link" href="https://github.com/ManueloIG/AMR-Colour-Sorting-and-Pickup">View repository ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-art regression-art">
+              <svg viewBox="0 0 360 190" role="img" aria-label="Illustration of a linear regression plot">
+                <g stroke="#9ab8b1" stroke-width="1" opacity=".55">
+                  <path d="M38 32H328 M38 65H328 M38 98H328 M38 131H328 M38 164H328 M38 32V164 M96 32V164 M154 32V164 M212 32V164 M270 32V164 M328 32V164"/>
+                </g>
+                <path d="M38 164H328 M38 164V25" stroke="#57756e" stroke-width="2" fill="none"/>
+                <path d="M48 148L315 42" stroke="#d77948" stroke-width="3" fill="none"/>
+                <g fill="#247669">
+                  <circle cx="55" cy="143" r="4"/><circle cx="75" cy="151" r="4"/><circle cx="92" cy="125" r="4"/>
+                  <circle cx="111" cy="134" r="4"/><circle cx="131" cy="110" r="4"/><circle cx="150" cy="119" r="4"/>
+                  <circle cx="169" cy="98" r="4"/><circle cx="188" cy="103" r="4"/><circle cx="207" cy="82" r="4"/>
+                  <circle cx="228" cy="86" r="4"/><circle cx="248" cy="65" r="4"/><circle cx="266" cy="72" r="4"/>
+                  <circle cx="289" cy="49" r="4"/><circle cx="311" cy="53" r="4"/>
+                </g>
+              </svg>
+            </div>
+            <div class="card-body">
+              <p class="category">02 · Data analysis</p>
+              <h3>Vehicle CO₂ Prediction</h3>
+              <p>An exploratory multiple linear regression notebook using engine size and combined fuel consumption to estimate emissions.</p>
+              <div class="tags"><span>Python</span><span>Pandas</span><span>Scikit-learn</span></div>
+              <a class="project-link" href="https://github.com/ManueloIG/CO2-Emission-Prediction">View repository ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-art chart-art"><img src="assets/category-chart.png" alt="Example horizontal bar chart of travel mode categories"></div>
+            <div class="card-body">
+              <p class="category">03 · Visualisation</p>
+              <h3>Categorical Data Visualisation</h3>
+              <p>A reusable Python function for counting categories and displaying their frequencies in horizontal bar charts.</p>
+              <div class="tags"><span>Python</span><span>Pandas</span><span>Matplotlib</span></div>
+              <a class="project-link" href="https://github.com/ManueloIG/Data-Visualisation">View repository ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="skills">
+      <p class="eyebrow">Technical toolkit</p>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div><h3>Engineering</h3><p>Mechatronics, Arduino, sensor integration, motor control and mechanical prototyping.</p></div>
+        <div><h3>Data & software</h3><p>Python, Pandas, NumPy, Matplotlib, Jupyter and scikit-learn.</p></div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div><p class="eyebrow">Get in touch</p><h2>Connect with me</h2><p>Explore my work and contact options on GitHub.</p></div>
+        <a class="button light" href="https://github.com/ManueloIG">Visit GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Emmanuel Ifeka · Engineering & data portfolio</footer>
+</body>
+</html>
