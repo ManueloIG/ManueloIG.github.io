@@ -1,16 +1,13 @@
 # Emmanuel Ifeka Portfolio
 
-A static portfolio for GitHub Pages featuring engineering and data projects.
+A responsive, static portfolio with separate pages for the profile, projects, experience and contact. Four project case studies cover robotics, vehicle emissions prediction, categorical visualisation and Prep50 workflow automation.
 
-## Preview locally
+## Preview
 
-Open index.html in a browser. The site uses plain HTML and CSS and has no build step.
+Open `index.html` in a browser. For a local server, run `python -m http.server` from this folder and visit `http://localhost:8000`.
 
-## Publish with GitHub Pages
+## GitHub Pages
 
-1. Create a public repository named ManueloIG.github.io on GitHub.
-2. Add index.html, styles.css and the assets folder to the repository root.
-3. In repository Settings, open Pages. Select Deploy from a branch, then choose the main branch and root folder.
-4. Visit https://ManueloIG.github.io after deployment completes.
+Upload the contents of this folder to the root of `ManueloIG.github.io`. In the repository settings, open Pages and choose deployment from the main branch and root folder.
 
-Project links point to the existing ManueloIG repositories. The regression graphic is an illustration of the modelling approach.
+The Prep50 screenshots included here have private fields removed. The execution statistics describe the displayed snapshot. The regression graphic is an illustration.
