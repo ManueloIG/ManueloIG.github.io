@@ -1,0 +1,9 @@
+
+.cv-panel { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center; padding-block:48px; border-top:1px solid var(--line); }
+.cv-panel h2 { margin-bottom:8px; }
+.cv-panel p:last-child { color:var(--muted); margin-bottom:0; }
+.cv-links { display:grid; gap:12px; }
+.cv-links a { display:flex; justify-content:space-between; gap:12px; align-items:center; background:var(--white); border:1px solid var(--line); border-radius:12px; padding:14px 18px; font-weight:750; }
+.cv-links a:hover { border-color:#a54c16; }
+.cv-links span { color:#874012; font-size:13px; }
+@media(max-width:760px) { .cv-panel { grid-template-columns:1fr; padding-block:32px; } }
